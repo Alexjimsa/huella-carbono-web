@@ -1,0 +1,72 @@
+---
+import scale from "../../assets/iconos/scale.svg"
+import trophy from "../../assets/iconos/trophy.svg"
+import documentCurrencyEuro from "../../assets/iconos/document-currency-euro.svg"
+
+import BeneficiosCard from "./Beneficios-card.astro"
+---
+
+<section>
+    <h2>Beneficios Destacados</h2>
+    <ul>
+        <BeneficiosCard 
+            path={scale.src}
+            title="Cumplimiento legal y normativo"
+        />
+        <BeneficiosCard
+            path={trophy.src}
+            title="Mejora de imagen y reputación"
+        />
+        <BeneficiosCard
+            path={documentCurrencyEuro.src}
+            title="Acceso a licitaciones públicas y ayudas"
+        />
+    </ul>
+    <p>Ver <a href="/normativa-beneficios">más beneficios</a>.</p>
+</section>
+
+<style>
+    ul {
+        padding: 0;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 2rem;
+        text-align: center;
+        background-color: #f9f9f9;
+    }
+
+    h2 {
+        margin-bottom: 0.5rem;
+        color: #333;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-bottom: 0;
+
+        padding: 1rem;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    a {
+        color: #007bff;
+        text-decoration: none;
+
+        transition: text-decoration 0.3s;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>

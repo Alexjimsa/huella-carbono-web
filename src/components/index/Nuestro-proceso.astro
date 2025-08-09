@@ -1,0 +1,73 @@
+---
+import datos from '../../assets/hero/datos.png';
+import analisis from '../../assets/hero/analisis.png';
+import informe from '../../assets/hero/informe.png';
+import registro from '../../assets/hero/registro.png';
+
+import Card from './Proceso-card.astro';
+---
+<section>
+    <h2>Nuestro Proceso</h2>
+    <div class="process-grid">
+        <Card
+            imgSrc={datos.src}
+            imgAlt="Carpeta con datos"
+            title="Reunión & datos"
+            description="Recogemos la información de tu actividad."
+        />
+        <Card
+            imgSrc={analisis.src}
+            imgAlt="Calculadora y gráficos para análisis de emisiones"
+            title="Análisis de emisiones"
+            description="Aplicamos ISO 14064 / GHG Protocol."
+        />
+        <Card
+            imgSrc={informe.src}
+            imgAlt="Informe pdf validado"
+            title="Informe validado"
+            description="Te entregamos un reporte claro y accionable."
+        />
+        <Card
+            imgSrc={registro.src}
+            imgAlt="Documento con un sello oficial"
+            title="Registro oficial"
+            description="Gestionamos el alta en el Ministerio y emitimos el certificado."
+        />
+    </div>
+</section>
+
+<style>
+
+    section {
+        padding: 2rem;
+        text-align: center;
+        background-color: #f9f9f9;
+    }
+
+    .process-grid {
+        display: grid;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    /* Disposición vertical (móvil) */
+    @media (max-width: 640px) {
+        .process-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Disposición 2x2 (tablet) */
+    @media (min-width: 641px) and (max-width: 1024px) {
+        .process-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    /* Disposición horizontal (desktop) */
+    @media (min-width: 1025px) {
+        .process-grid {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+</style>

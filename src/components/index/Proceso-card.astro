@@ -1,0 +1,30 @@
+---
+const { imgSrc, imgAlt, title, description } = Astro.props;
+---
+
+<article>
+    <img src={imgSrc} alt={imgAlt}>
+    <h3>{title}</h3>
+    <p>{description}</p>
+</article>
+
+<style>
+    article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1rem;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    img {
+        width: 10rem;
+    }
+    p {
+        text-align: start;
+    }
+</style>
